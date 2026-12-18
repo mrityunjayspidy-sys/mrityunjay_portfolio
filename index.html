@@ -54,7 +54,7 @@
         <section id="welcome" class="page-section">
             <div class="welcome-content section-container">
                 <span class="welcome-tagline reveal">WELCOME TO MY CREATIVE SPACE</span>
-                
+
                 <!-- React Bits TextPressure Component ("Hello!") -->
                 <div id="welcome-text-pressure-root" class="welcome-text-pressure-wrapper reveal reveal-delay-1"></div>
 
@@ -94,7 +94,7 @@
                         </p>
                         <div class="home-stats reveal reveal-delay-3">
                             <div class="stat-item">
-                                <span class="stat-num">3</span>
+                                <span class="stat-num">7</span>
                                 <span class="stat-label">Projects</span>
                             </div>
                             <div class="stat-item">
@@ -102,7 +102,7 @@
                                 <span class="stat-label">Grades</span>
                             </div>
                             <div class="stat-item">
-                                <span class="stat-num">1</span>
+                                <span class="stat-num">2</span>
                                 <span class="stat-label">Years Exp</span>
                             </div>
                         </div>
@@ -378,7 +378,8 @@
             <div class="section-container">
                 <div class="section-header reveal">
                     <h2>Achievements</h2>
-                    <p>A collection of awards, trophies, certificates &amp; recognitions earned through hard work and dedication</p>
+                    <p>A collection of awards, trophies, certificates &amp; recognitions earned through hard work and
+                        dedication</p>
                 </div>
 
                 <!-- React Bits CircularGallery Component -->
@@ -495,173 +496,173 @@
 
     <!-- React Components Launcher -->
     <script type="module">
-      import React from 'react';
-      import { createRoot } from 'react-dom/client';
-      import Particles from './Particles.js';
-      import TextPressure from './TextPressure.js';
-      import TextType from './TextType.js';
-      import CircularGallery from './CircularGallery.js';
+        import React from 'react';
+        import { createRoot } from 'react-dom/client';
+        import Particles from './Particles.js';
+        import TextPressure from './TextPressure.js';
+        import TextType from './TextType.js';
+        import CircularGallery from './CircularGallery.js';
 
-      // Award Modal Handler
-      function openAwardModal(item) {
-        const modal = document.getElementById('award-modal');
-        const modalImg = document.getElementById('award-modal-img');
-        const modalTag = document.getElementById('award-modal-tag');
-        const modalTitle = document.getElementById('award-modal-title');
-        const modalDesc = document.getElementById('award-modal-desc');
+        // Award Modal Handler
+        function openAwardModal(item) {
+            const modal = document.getElementById('award-modal');
+            const modalImg = document.getElementById('award-modal-img');
+            const modalTag = document.getElementById('award-modal-tag');
+            const modalTitle = document.getElementById('award-modal-title');
+            const modalDesc = document.getElementById('award-modal-desc');
 
-        if (modal && item) {
-          if (modalImg) modalImg.src = item.image;
-          if (modalTag) modalTag.textContent = item.tag || 'Achievement';
-          if (modalTitle) modalTitle.textContent = item.title || item.text;
-          if (modalDesc) modalDesc.textContent = item.desc || '';
-          modal.classList.add('active');
+            if (modal && item) {
+                if (modalImg) modalImg.src = item.image;
+                if (modalTag) modalTag.textContent = item.tag || 'Achievement';
+                if (modalTitle) modalTitle.textContent = item.title || item.text;
+                if (modalDesc) modalDesc.textContent = item.desc || '';
+                modal.classList.add('active');
+            }
         }
-      }
 
-      const modalCloseBtn = document.getElementById('award-modal-close');
-      const modalOverlay = document.getElementById('award-modal');
-      if (modalCloseBtn && modalOverlay) {
-        modalCloseBtn.addEventListener('click', () => modalOverlay.classList.remove('active'));
-        modalOverlay.addEventListener('click', (e) => {
-          if (e.target === modalOverlay) modalOverlay.classList.remove('active');
-        });
-      }
+        const modalCloseBtn = document.getElementById('award-modal-close');
+        const modalOverlay = document.getElementById('award-modal');
+        if (modalCloseBtn && modalOverlay) {
+            modalCloseBtn.addEventListener('click', () => modalOverlay.classList.remove('active'));
+            modalOverlay.addEventListener('click', (e) => {
+                if (e.target === modalOverlay) modalOverlay.classList.remove('active');
+            });
+        }
 
-      // 1. Initialize Interactive Particles Background Component
-      const bgContainer = document.getElementById('particles-bg');
-      if (bgContainer) {
-        const bgRoot = createRoot(bgContainer);
-        bgRoot.render(
-          React.createElement(Particles, {
-            particleColors: ["#ffffff", "#818cf8", "#c084fc", "#38bdf8"],
-            particleCount: 250,
-            particleSpread: 12,
-            speed: 0.12,
-            particleBaseSize: 100,
-            moveParticlesOnHover: true,
-            particleHoverFactor: 1,
-            alphaParticles: true,
-            disableRotation: false,
-            cameraDistance: 20
-          })
-        );
-      }
+        // 1. Initialize Interactive Particles Background Component
+        const bgContainer = document.getElementById('particles-bg');
+        if (bgContainer) {
+            const bgRoot = createRoot(bgContainer);
+            bgRoot.render(
+                React.createElement(Particles, {
+                    particleColors: ["#ffffff", "#818cf8", "#c084fc", "#38bdf8"],
+                    particleCount: 250,
+                    particleSpread: 12,
+                    speed: 0.12,
+                    particleBaseSize: 100,
+                    moveParticlesOnHover: true,
+                    particleHoverFactor: 1,
+                    alphaParticles: true,
+                    disableRotation: false,
+                    cameraDistance: 20
+                })
+            );
+        }
 
-      // 2. Initialize TextPressure Welcome Component ("Hello!")
-      const welcomeContainer = document.getElementById('welcome-text-pressure-root');
-      if (welcomeContainer) {
-        const welcomeRoot = createRoot(welcomeContainer);
-        welcomeRoot.render(
-          React.createElement(TextPressure, {
-            text: "Hello!",
-            flex: true,
-            alpha: false,
-            stroke: false,
-            width: true,
-            weight: true,
-            italic: true,
-            textColor: "#ffffff",
-            strokeColor: "#ff0000",
-            minFontSize: 36
-          })
-        );
-      }
+        // 2. Initialize TextPressure Welcome Component ("Hello!")
+        const welcomeContainer = document.getElementById('welcome-text-pressure-root');
+        if (welcomeContainer) {
+            const welcomeRoot = createRoot(welcomeContainer);
+            welcomeRoot.render(
+                React.createElement(TextPressure, {
+                    text: "Hello!",
+                    flex: true,
+                    alpha: false,
+                    stroke: false,
+                    width: true,
+                    weight: true,
+                    italic: true,
+                    textColor: "#ffffff",
+                    strokeColor: "#ff0000",
+                    minFontSize: 36
+                })
+            );
+        }
 
-      // 3. Initialize TextType Dynamic Typing Component on Welcome Page
-      const textTypeContainer = document.getElementById('welcome-text-type-root');
-      if (textTypeContainer) {
-        const textTypeRoot = createRoot(textTypeContainer);
-        textTypeRoot.render(
-          React.createElement(TextType, {
-            text: [
-              "A passionate newcomer seeking the right opportunity to apply foundational skills, embrace new challenges, and rapidly grow as a professional."
-            ],
-            typingSpeed: 45,
-            pauseDuration: 3000,
-            deletingSpeed: 25,
-            loop: true,
-            showCursor: true,
-            cursorCharacter: "|",
-            cursorBlinkDuration: 0.5
-          })
-        );
-      }
+        // 3. Initialize TextType Dynamic Typing Component on Welcome Page
+        const textTypeContainer = document.getElementById('welcome-text-type-root');
+        if (textTypeContainer) {
+            const textTypeRoot = createRoot(textTypeContainer);
+            textTypeRoot.render(
+                React.createElement(TextType, {
+                    text: [
+                        "A passionate newcomer seeking the right opportunity to apply foundational skills, embrace new challenges, and rapidly grow as a professional."
+                    ],
+                    typingSpeed: 45,
+                    pauseDuration: 3000,
+                    deletingSpeed: 25,
+                    loop: true,
+                    showCursor: true,
+                    cursorCharacter: "|",
+                    cursorBlinkDuration: 0.5
+                })
+            );
+        }
 
-      // 3. Initialize 3D CircularGallery in Achievement Section with Click Detail Modal
-      const galleryContainer = document.getElementById('achievement-gallery-root');
-      if (galleryContainer) {
-        const galleryRoot = createRoot(galleryContainer);
-        galleryRoot.render(
-          React.createElement(CircularGallery, {
-            bend: 3,
-            textColor: "#ffffff",
-            borderRadius: 0.05,
-            scrollSpeed: 2,
-            scrollEase: 0.05,
-            font: "bold 24px sans-serif",
-            onItemClick: (item) => openAwardModal(item),
-            items: [
-              {
-                image: 'award5.jpeg',
-                text: "Sports Champion 2021",
-                title: "Sports Champion 2021",
-                tag: "Sports",
-                desc: "Awarded the Sports Champion award by Vivekananda Matric. Hr. Sec. School, Redhills for outstanding performance in sports activities in the year 2021."
-              },
-              {
-                image: 'award1.jpg',
-                text: "Academic Meritor 2022-23",
-                title: "Academic Meritor 2022 – 2023",
-                tag: "Academic Excellence",
-                desc: "Awarded the Academic Meritor trophy by Vivekananda Matric. Hr. Sec. School, Redhills for outstanding academic performance in the year 2022–2023."
-              },
-              {
-                image: 'award2.jpg',
-                text: "Gandhi Jayanthi 2nd Place",
-                title: "Gandhi Jayanthi – 2nd Place (2020–21)",
-                tag: "Competition",
-                desc: "Secured Second Place in the 151st Gandhi Jayanthi Celebration Online Competition conducted by Vivekananda Matric. Hr. Sec. School on 02.10.2020."
-              },
-              {
-                image: 'award3.jpg',
-                text: "Academic Meritor Recognition",
-                title: "Academic Meritor – Recognition (2023–2024)",
-                tag: "Academic Excellence",
-                desc: "Recognised again for consistent academic excellence at Vivekananda Matric. Hr. Sec. School, Redhills, Ch-52."
-              },
-              {
-                image: 'award4.jpg',
-                text: "Academic Meritor 100% CS",
-                title: "Academic Meritor 2024 – 2025",
-                tag: "Academic Excellence",
-                desc: "Honoured with the Academic Meritor award for the year 2024–2025 and scored 100% in Computer Science."
-              },
-              {
-                image: 'cert1.jpg',
-                text: "Smart India Hackathon",
-                title: "Internal Smart India Hackathon 2025",
-                tag: "Hackathon",
-                desc: "Presented the idea 'Disaster Response Drone in Remote Areas' at the Internal Smart India Hackathon 2025, organised by IIC, Vel Tech High Tech Dr. Rangarajan Dr. Sakunthala Engineering College on 25th September, 2025."
-              },
-              {
-                image: 'cert2.jpg',
-                text: "Precise Energy 2025",
-                title: "Precise Energy 2025 – Final Stage",
-                tag: "International Olympiad",
-                desc: "Reached the Final Stage of the Precise Energy 2025 Olympiad in Mathematics, Chemistry & Physics for students of the Kudankulam NPP region, organised by ASE Rosatom & MEPhI, September 2025."
-              },
-              {
-                image: 'cert3.jpg',
-                text: "SAMHITA'26 Hackathon MIT",
-                title: "SAMHITA'26 Hackathon – MIT Anna University",
-                tag: "Inter-College Symposium",
-                desc: "Participated in the Hackathon event of SAMHITA'26, an Inter-College Technical Symposium held on 7–8th March 2026, organised by ITA, Department of Information Technology, Madras Institute of Technology, Anna University, Chennai."
-              }
-            ]
-          })
-        );
-      }
+        // 3. Initialize 3D CircularGallery in Achievement Section with Click Detail Modal
+        const galleryContainer = document.getElementById('achievement-gallery-root');
+        if (galleryContainer) {
+            const galleryRoot = createRoot(galleryContainer);
+            galleryRoot.render(
+                React.createElement(CircularGallery, {
+                    bend: 3,
+                    textColor: "#ffffff",
+                    borderRadius: 0.05,
+                    scrollSpeed: 2,
+                    scrollEase: 0.05,
+                    font: "bold 24px sans-serif",
+                    onItemClick: (item) => openAwardModal(item),
+                    items: [
+                        {
+                            image: 'award5.jpeg',
+                            text: "Sports Champion 2021",
+                            title: "Sports Champion 2021",
+                            tag: "Sports",
+                            desc: "Awarded the Sports Champion award by Vivekananda Matric. Hr. Sec. School, Redhills for outstanding performance in sports activities in the year 2021."
+                        },
+                        {
+                            image: 'award1.jpg',
+                            text: "Academic Meritor 2022-23",
+                            title: "Academic Meritor 2022 – 2023",
+                            tag: "Academic Excellence",
+                            desc: "Awarded the Academic Meritor trophy by Vivekananda Matric. Hr. Sec. School, Redhills for outstanding academic performance in the year 2022–2023."
+                        },
+                        {
+                            image: 'award2.jpg',
+                            text: "Gandhi Jayanthi 2nd Place",
+                            title: "Gandhi Jayanthi – 2nd Place (2020–21)",
+                            tag: "Competition",
+                            desc: "Secured Second Place in the 151st Gandhi Jayanthi Celebration Online Competition conducted by Vivekananda Matric. Hr. Sec. School on 02.10.2020."
+                        },
+                        {
+                            image: 'award3.jpg',
+                            text: "Academic Meritor Recognition",
+                            title: "Academic Meritor – Recognition (2023–2024)",
+                            tag: "Academic Excellence",
+                            desc: "Recognised again for consistent academic excellence at Vivekananda Matric. Hr. Sec. School, Redhills, Ch-52."
+                        },
+                        {
+                            image: 'award4.jpg',
+                            text: "Academic Meritor 100% CS",
+                            title: "Academic Meritor 2024 – 2025",
+                            tag: "Academic Excellence",
+                            desc: "Honoured with the Academic Meritor award for the year 2024–2025 and scored 100% in Computer Science."
+                        },
+                        {
+                            image: 'cert1.jpg',
+                            text: "Smart India Hackathon",
+                            title: "Internal Smart India Hackathon 2025",
+                            tag: "Hackathon",
+                            desc: "Presented the idea 'Disaster Response Drone in Remote Areas' at the Internal Smart India Hackathon 2025, organised by IIC, Vel Tech High Tech Dr. Rangarajan Dr. Sakunthala Engineering College on 25th September, 2025."
+                        },
+                        {
+                            image: 'cert2.jpg',
+                            text: "Precise Energy 2025",
+                            title: "Precise Energy 2025 – Final Stage",
+                            tag: "International Olympiad",
+                            desc: "Reached the Final Stage of the Precise Energy 2025 Olympiad in Mathematics, Chemistry & Physics for students of the Kudankulam NPP region, organised by ASE Rosatom & MEPhI, September 2025."
+                        },
+                        {
+                            image: 'cert3.jpg',
+                            text: "SAMHITA'26 Hackathon MIT",
+                            title: "SAMHITA'26 Hackathon – MIT Anna University",
+                            tag: "Inter-College Symposium",
+                            desc: "Participated in the Hackathon event of SAMHITA'26, an Inter-College Technical Symposium held on 7–8th March 2026, organised by ITA, Department of Information Technology, Madras Institute of Technology, Anna University, Chennai."
+                        }
+                    ]
+                })
+            );
+        }
     </script>
 
     <!-- Scripts -->
